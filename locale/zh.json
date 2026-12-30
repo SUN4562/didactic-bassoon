@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub 问候示例",
+    "description": "一个最小 DSH 插件示例：注册 github_hello 工具，向传入的名字返回一句简短问候。"
+  }
+}
