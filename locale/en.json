@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub hello example",
+    "description": "A minimal DSH plugin example. It registers the github_hello tool, which replies with a short greeting to the name you pass."
+  }
+}
