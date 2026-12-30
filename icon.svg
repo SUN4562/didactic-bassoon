@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M11 7h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-7l-5 4v-4h-2a4 4 0 0 1-4-4v-8a4 4 0 0 1 4-4Z" fill="url(#dsh-github-hello-bubble)"/>
+  <circle cx="13.5" cy="15" r="1.4" fill="#F4F7FB"/>
+  <circle cx="18" cy="15" r="1.4" fill="#F4F7FB"/>
+  <circle cx="22.5" cy="15" r="1.4" fill="#F4F7FB"/>
+  <defs>
+    <linearGradient id="dsh-github-hello-bubble" x1="7" y1="7" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B86C8"/>
+      <stop offset="1" stop-color="#3A5F9A"/>
+    </linearGradient>
+  </defs>
+</svg>
